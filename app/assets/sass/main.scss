@@ -433,6 +433,14 @@
   z-index: 4;
 }
 
+.nhsuk-bp-graph-cell-clinic {
+  flex-grow: 1;
+  border-bottom: 1px solid white;
+  border-left: 1px solid white;
+  background: transparent;
+  z-index: 4;
+}
+
 .nhsuk-bp-first-in-column {
   border-bottom: none;
 }
@@ -442,6 +450,10 @@
   border-left: none;
 }
 
+.nhsuk-bp-first-in-row-clinic {
+  flex-grow: 1;
+  border-left: none;
+}
 
 .nhsuk-bp-graph-marker {
   position: absolute;
